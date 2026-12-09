@@ -1,0 +1,10 @@
+- Fixed city alias matching to ignore case and normalize whitespace.
+- Fixed experience parsing to use the lowest year value in a range (for example, 0-2).
+- Fixed duplicate detection to compare company, title and city case-insensitively.
+- Duplicate identity ignores URL tracking parameters because URLs are not part of the post key.
+- Added search() with city, title substring and fresher-only filters.
+- Search results normalize cities and sort newest first.
+- Added a FastAPI GET /jobs endpoint and a /health endpoint.
+- Added requirements.txt for FastAPI, Uvicorn and pytest.
+- Kept the supplied tests unchanged.
+- Did not deploy the API; deployment credentials/account access were not available.
